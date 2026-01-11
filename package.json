@@ -12,10 +12,14 @@
     "sb-stop": "supabase stop --debug --all",
     "sb-restart": "supabase stop --debug --all && supabase start --debug --ignore-health-check",
     "sb-db-reset": "supabase db reset",
-    "sb-db-types": "supabase gen types typescript --local > src/utils/supabase/types.ts"
+    "sb-db-types": "supabase gen types typescript --local > src/utils/supabase/types.ts",
+    "android": "npx cap open android"
   },
   "dependencies": {
     "@bprogress/next": "^3.2.12",
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/cli": "^7.4.4",
+    "@capacitor/core": "^7.4.4",
     "@ducanh2912/next-pwa": "^10.2.9",
     "@heroui/react": "^2.8.3",
     "@hookform/resolvers": "^5.2.1",
