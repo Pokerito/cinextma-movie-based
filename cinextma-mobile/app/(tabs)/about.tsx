@@ -1,9 +1,11 @@
-import { View, Text } from 'react-native';
+import { Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 export default function AboutScreen() {
-    return (
-        <View className="flex-1 items-center justify-center bg-white dark:bg-black">
-            <Text className="text-xl font-bold dark:text-white">About</Text>
-        </View>
-    );
+  return (
+    <SafeAreaView style={{ flex: 1, backgroundColor: 'black', alignItems: 'center', justifyContent: 'center' }}>
+      <Text style={{ color: 'white', fontSize: 20, fontWeight: 'bold' }}>About Cinextma</Text>
+      <Text style={{ color: '#9ca3af', marginTop: 10 }}>Version 1.0.0</Text>
+    </SafeAreaView>
+  );
 }
