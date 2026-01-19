@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Cinextma</string>
+    <string name="title_activity_main">Cinextma</string>
+    <string name="package_name">com.cinextma.app</string>
+    <string name="custom_url_scheme">com.cinextma.app</string>
+</resources>
